@@ -1,0 +1,6 @@
+{
+  "name": "NASA Space Apps 2026",
+  "description": "A modern starter foundation for NASA Space Apps Challenge 2026 projects, ready for open data and geospatial API integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
